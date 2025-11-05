@@ -1,0 +1,17 @@
+POST http://localhost:5000/api/users
+Content-Type: application/json
+
+{
+    "name": "bob",
+    "email": "11b@gmail.com",
+    "password": "11223344"
+}
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "11b@gmail.com",
+    "password": "11223344"
+}
